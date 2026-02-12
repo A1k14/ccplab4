@@ -1,0 +1,3 @@
+C:\Users\a1k14\Downloads\WinterPractice_2courses\T4\t4\t4\x64\Debug\t4.vcxproj.AssemblyReference.cache
+C:\Users\a1k14\Downloads\WinterPractice_2courses\T4\t4\t4\x64\Debug\t4.MyForm.resources
+C:\Users\a1k14\Downloads\WinterPractice_2courses\T4\t4\t4\x64\Debug\t4.vcxproj.GenerateResource.cache
